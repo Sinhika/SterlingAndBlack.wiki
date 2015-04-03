@@ -3,6 +3,7 @@
 
 **1.7.10-1.5.0:**
 *     re-wrote to work with Simple Ores 1.5.2+
+*     removed all mob-equipage code.
 
 **1.7.10-1.4.3:**
 *     re-wrote to use akkamaddiCore
