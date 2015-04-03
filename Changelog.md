@@ -1,0 +1,13 @@
+**1.7.10-1.4.3:**
+    re-wrote to use akkamaddiCore
+    added "equip mobs" option to config.
+    made metal blocks useable as beacon bases.
+
+**1.7.10-1.4.2:**
+    updated to 1.7.10
+    better integration with OnlySilver--sterling silver and black silver are registered as "silver" for the purpose of taking OnlySilver-specific enchantments.
+    Registered Black Silver with OnlySilver's werewolf-handler instead of re-inventing the wheel.
+
+**1.7.2-1.4.0:**
+    Initial port from akkamaddi's 1.6.4 version.
+
