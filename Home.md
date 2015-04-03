@@ -31,6 +31,7 @@ Sterling Steel is created in the Fusion Furnace. One iron ingot and one silver i
 
 Sterling Steel: Iron + Silver : (SC) Coal / Charoal (MC) Lapis Chunk (LC) Glowstone Dust
 
+![Black Silver fusion recipes](http://www.mediafire.com/convkey/e471/slzb9st1t25b771fg.jpg)
 Black Silver: Silver + Onlx : (SC) Small Sterling Steel Chunk (MC) Medium Sterling Steel Chunk (LC) Large Sterling Steel Chunk
 
 Chunks follow standard compounding recipes. It is best to always try to make large chunks. Large chunks are then smelted to produce ingots.
@@ -60,13 +61,13 @@ Recycling recipes based on "Simple Fusion Recycle" are incorporated in "Sterling
 ![RecycleSterling Steel sword and chestplate.](http://www.mediafire.com/convkey/1a1e/sbd1a6dbdm4ea9nfg.jpg)
 ![Recycle Black Silver sword and chestplate.](http://www.mediafire.com/convkey/c953/4u3au1429ggdxikfg.jpg)
 
-Material: **Sterling Steel** ......... Recycles into: Large Sterling Steel Chunk
-Catalyst: Coal / Charcoal ........ Second item: gravel block
-Recyclable items: helm, _chest plate, leggings_, boots, sword, pickaxe, axe, shovel, hoe
+Material: **Sterling Steel** ......... Recycles into: Large Sterling Steel Chunk  
+Catalyst: Coal / Charcoal ........ Second item: gravel block  
+Recyclable items: helm, _chest plate, leggings_, boots, sword, pickaxe, axe, shovel, hoe  
 
-Material: **Black Silver** ........... Recycles into: Large Black Silver Chunk
-Catalyst: Lava bucket ............ Second item: gravel block
-Recyclable items: helm, _chest plate, leggings_, boots, sword, pickaxe, axe, shovel, hoe
+Material: **Black Silver** ........... Recycles into: Large Black Silver Chunk  
+Catalyst: Lava bucket ............ Second item: gravel block  
+Recyclable items: helm, _chest plate, leggings_, boots, sword, pickaxe, axe, shovel, hoe  
 
-Items in _italics _produce two recycled chunks, but require two blocks of gravel and two lumps of coal / charcoal (only one lava bucket, as they don't stack).
+Items in _italics_ produce two recycled chunks, but require two blocks of gravel and two lumps of coal / charcoal (only one lava bucket, as they don't stack).
 
