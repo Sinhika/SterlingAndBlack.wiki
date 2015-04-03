@@ -44,7 +44,16 @@ In the image above, the block is the only light source. Note that the light is n
 
 Additionally, the Sterling Steel blocks can sparkle. There is a Boolean variable in the config file:
 
-     Example goes here
+     general {
+        # Enables fusion furnace recycling recipes for Sterling & Black [default: false]
+        B:"Enable Sterling & Black recycling recipes?"=false
+
+        # Make Sterling Steel blocks sparkle, true or false? [default: false]
+        B:"Make Me Sparkle"=false
+
+        # Black Silver affects Mo'Creatures lycanthropes like silver, true or false [default: true]
+        B:"Works on MoCreatures lycanthropes"=true
+    }
 
 Change the value from "false" to "true", and when you re-start your game, particles will appear around Sterling Steel storage blocks.
 
