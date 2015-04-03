@@ -48,8 +48,8 @@ Additionally, the Sterling Steel blocks can sparkle. There is a Boolean variable
         # Enables fusion furnace recycling recipes for Sterling & Black [default: false]
         B:"Enable Sterling & Black recycling recipes?"=false
 
-        # Make Sterling Steel blocks sparkle, true or false? [default: false]
-        B:"Make Me Sparkle"=false
+        **# Make Sterling Steel blocks sparkle, true or false? [default: false]**
+        **B:"Make Me Sparkle"=false**
 
         # Black Silver affects Mo'Creatures lycanthropes like silver, true or false [default: true]
         B:"Works on MoCreatures lycanthropes"=true
@@ -65,7 +65,7 @@ With Zot's kind explanation of his code, Black Silver (not Sterling Steel) is ef
 
 ## Recycle Your Sterling & Black
 
-Recycling recipes based on "Simple Fusion Recycle" are incorporated in "Sterling & Black" for the materials in the mod. To enable these recipes, change the boolean for the entry "enable recycling recipes" from false to true. See the "Recycling" section.
+Recycling recipes based on "Simple Fusion Recycle" are incorporated in "Sterling & Black" for the materials in the mod. To enable these recipes, change the boolean for the entry "Enable Sterling & Black recycling recipes" from false to true. See the "general" section in the config file.
 
 ![RecycleSterling Steel sword and chestplate.](http://www.mediafire.com/convkey/1a1e/sbd1a6dbdm4ea9nfg.jpg)
 ![Recycle Black Silver sword and chestplate.](http://www.mediafire.com/convkey/c953/4u3au1429ggdxikfg.jpg)
