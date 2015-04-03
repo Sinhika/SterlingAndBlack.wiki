@@ -43,8 +43,10 @@ Ingots can also be crafted into a standard storage block. The storage blocks for
 In the image above, the block is the only light source. Note that the light is not bright enough to be useful against mob spawning, but is noticeable at night or underground.
 
 Additionally, the Sterling Steel blocks can sparkle. There is a Boolean variable in the config file, in the "general" section:
+
         # Make Sterling Steel blocks sparkle, true or false? [default: false]
         B:"Make Me Sparkle"=false
+
 Change the value from "false" to "true", and when you re-start your game, particles will appear around Sterling Steel storage blocks.
 
 Sterling & Black recipes use metadata wildcards, so coal and charcoal are interchangeable. Also, in crafting recipes, "wood sticks" are the Ore Directory entry (following AleXndr's and Zot's standards), so wood sticks from mods that are registered will work with these recipes.
@@ -52,12 +54,14 @@ Sterling & Black recipes use metadata wildcards, so coal and charcoal are interc
 Sterling Steel can be used to create rails (not Black Silver), at a higher rate of return than plain iron (24 vs 16).
 
 With Zot's kind explanation of his code, Black Silver (not Sterling Steel) is effective versus werewolves from the "Mo' Creatures" mod, just as normal Silver. Anti-werewolf effectiveness is enabled by default, but you can toggle it off via the config file: see the "general" section:
+
     # Black Silver affects Mo'Creatures lycanthropes like silver, true or false [default: true]
     B:"Works on MoCreatures lycanthropes"=true
 
 ## Recycle Your Sterling & Black
 
 Recycling recipes based on "Simple Fusion Recycle" are incorporated in "Sterling & Black" for the materials in the mod. To enable these recipes, change the boolean for the entry "Enable Sterling & Black recycling recipes" from false to true. See the "general" section in the config file:
+
     # Enables fusion furnace recycling recipes for Sterling & Black [default: false]
     B:"Enable Sterling & Black recycling recipes?"=false
 
