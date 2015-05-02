@@ -6,9 +6,9 @@ The good developer Zot201 has created a Simple Ores 2 plug-in that re-introduces
 
 This plug-in introduces two Silver alloys, Sterling Steel and Black Silver.
 
-**IMPORTANT** : This addition requires Simple Core API 1.0.3+, Simple Ores 1.5.2+, and Fusion 1.5.2+, and also has a hard dependency on Only Silver. While it should have a minimum requirement of Only Silver 1.6.6 (it uses the new API file and is 1.7.2), it is recommended to use the most recent version of Only Silver.
+**IMPORTANT** : This addition requires Simple Core API 1.0.3+, Simple Ores 1.5.2+, and Fusion 1.5.2+, and also has a soft dependency on Only Silver. While it should have a minimum requirement of Only Silver 1.6.6 (it uses the new API file and is 1.7.2), it is recommended to use the most recent version of Only Silver.
 
-If you do not have Simple Ores 2 and Only Silver, Minecraft will not start properly. Make sure you have the most recent Only Silver.
+Sterling & Black has been recently re-written to work with any mod that provides silver ingots, as long as they are properly entered in the ore dictionary as "ingotSilver". It has been verified to work with Thermal Foundation's silver ingots. However, the special silver-only enchantments are only available if OnlySilver is installed.
 
 Sterling Steel is an alloy that is durable, and largely maintains silver's high enchantability. It appears similar to iron equipment, but with a blueish tint. It can be used to create a full set of tools and armor.
 Sterling Steel is stronger than standard silver, with a much higher durability, and only a small loss in enchantability.
