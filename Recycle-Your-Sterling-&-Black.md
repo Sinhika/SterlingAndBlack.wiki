@@ -1,5 +1,3 @@
-## Recycle Your Sterling & Black
-
 Recycling recipes based on "Simple Fusion Recycle" are incorporated in "Sterling & Black" for the materials in the mod. To enable these recipes, change the boolean for the entry "Enable Sterling & Black recycling recipes" from false to true. See the "general" section in the config file:
 
     # Enables fusion furnace recycling recipes for Sterling & Black [default: false]
