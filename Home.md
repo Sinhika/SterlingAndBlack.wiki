@@ -32,7 +32,7 @@ Sterling Steel is created in the Fusion Furnace. One iron ingot and one silver i
 Sterling Steel: Iron + Silver : (SC) Coal / Charoal (MC) Lapis Chunk (LC) Glowstone Dust
 
 ![Black Silver fusion recipes](https://raw.githubusercontent.com/Sinhika/SterlingAndBlack/1.15/images/BlackSilverFusionRecipe.png)
-Black Silver: Silver + Onlx : (SC) Small Sterling Steel Chunk (MC) Medium Sterling Steel Chunk (LC) Large Sterling Steel Chunk
+Black Silver: Silver + Onyx : (SC) Small Sterling Steel Chunk (MC) Medium Sterling Steel Chunk (LC) Large Sterling Steel Chunk
 
 Chunks follow standard compounding recipes. It is best to always try to make large chunks. Large chunks are then smelted to produce ingots.
 
