@@ -27,11 +27,11 @@ Black Silver armor is similarly retains natural magic. A full set of Black Silve
 
 Sterling Steel is created in the Fusion Furnace. One iron ingot and one silver ingot are mixed. Black Silver is created in a similar fashion, mixing Silver ingots with Onyx gems. The catalyst for Black Silver is a bit more unusual, being the chunks created for Sterling Steel. The refined ingots of Sterling Steel cannot be used; the raw chunks are dissolved as nucleation points for the Black Silver, leeching a small amount of Iron for durability.
 
-![Sterling Steel & Black Silver Fusion Recipes](http://www.mediafire.com/convkey/8f73/ocxf4be2mq1l3v7fg.jpg)
+![Sterling Steel & Black Silver Fusion Recipes](https://raw.githubusercontent.com/Sinhika/SterlingAndBlack/1.15/images/SterlingSteelFusionRecipes.png)
 
 Sterling Steel: Iron + Silver : (SC) Coal / Charoal (MC) Lapis Chunk (LC) Glowstone Dust
 
-![Black Silver fusion recipes](http://www.mediafire.com/convkey/e471/slzb9st1t25b771fg.jpg)
+![Black Silver fusion recipes](https://raw.githubusercontent.com/Sinhika/SterlingAndBlack/1.15/images/BlackSilverFusionRecipe.png)
 Black Silver: Silver + Onlx : (SC) Small Sterling Steel Chunk (MC) Medium Sterling Steel Chunk (LC) Large Sterling Steel Chunk
 
 Chunks follow standard compounding recipes. It is best to always try to make large chunks. Large chunks are then smelted to produce ingots.
