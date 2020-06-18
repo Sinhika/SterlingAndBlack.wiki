@@ -1,4 +1,4 @@
-# Documentation
+# Sterling and Black
 
 The good developer Zot201 has created a Simple Ores 2 plug-in that re-introduces the metal Silver, which was in Simple Ores 1 and removed in Simple Ores 2. Zot201 has extracted the code for Silver, made some updates, and returned Silver, from Silver ore to Silver armor to Silver bows, to Minecraft.
 
@@ -13,11 +13,11 @@ Sterling & Black has been recently re-written to work with any mod that provides
 Sterling Steel is an alloy that is durable, and largely maintains silver's high enchantability. It appears similar to iron equipment, but with a blueish tint. It can be used to create a full set of tools and armor.
 Sterling Steel is stronger than standard silver, with a much higher durability, and only a small loss in enchantability.
 
-![Sterling Steel Items](http://www.mediafire.com/convkey/82c1/il3wtvc0odkmc0vfg.jpg)
+![Sterling Steel Items](https://raw.githubusercontent.com/Sinhika/SterlingAndBlack/1.15/images/inventory.png)
 
 Black Silver is an alloy that is very strong, being slightly more powerful than its component Onyx, and a higher enchantability. It can be used to create a full set of tools and armor.
 
-![Black Silver Items](http://www.mediafire.com/convkey/d79e/d8eq12eugl39kq4fg.jpg)
+![Black Silver Items](https://raw.githubusercontent.com/Sinhika/SterlingAndBlack/1.15/images/BlackSilverStuff.png)
 
 Enchantability for armor is slightly higher than for tools for Sterling Steel and Black Silver.
 
@@ -38,7 +38,7 @@ Chunks follow standard compounding recipes. It is best to always try to make lar
 
 Ingots can also be crafted into a standard storage block. The storage blocks for Sterling Steel glow.
 
-![Glowing block of Sterling Steel](http://www.mediafire.com/convkey/bb5c/4qh3p7edsa57n6vfg.jpg)
+![Glowing block of Sterling Steel](https://raw.githubusercontent.com/Sinhika/SterlingAndBlack/1.15/images/glow.jpg)
 
 In the image above, the block is the only light source. Note that the light is not bright enough to be useful against mob spawning, but is noticeable at night or underground.
 
@@ -65,8 +65,8 @@ Recycling recipes based on "Simple Fusion Recycle" are incorporated in "Sterling
     # Enables fusion furnace recycling recipes for Sterling & Black [default: false]
     B:"Enable Sterling & Black recycling recipes?"=false
 
-![RecycleSterling Steel sword and chestplate.](http://www.mediafire.com/convkey/1a1e/sbd1a6dbdm4ea9nfg.jpg)
-![Recycle Black Silver sword and chestplate.](http://www.mediafire.com/convkey/c953/4u3au1429ggdxikfg.jpg)
+![RecycleSterling Steel sword and chestplate.](https://raw.githubusercontent.com/Sinhika/SterlingAndBlack/1.15/images/recycleSterling.png)
+![Recycle Black Silver sword and chestplate.](https://raw.githubusercontent.com/Sinhika/SterlingAndBlack/1.15/images/recycleBlackSilver.png)
 
 Material: **Sterling Steel** ......... Recycles into: Large Sterling Steel Chunk  
 Catalyst: Coal / Charcoal ........ Second item: gravel block  
