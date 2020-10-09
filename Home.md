@@ -1,8 +1,11 @@
 # Sterling and Black
 
-## 1.14.4 and later
-
 This add-on introduces two Silver alloys, Sterling Steel and Black Silver.
+
+## 1.16.3 and later
+**IMPORTANT** : This addition requires SimpleCoreLib 1.16.3-2.0.0.5+, Fusion 1.16.3-2.7.0.0+, and also has a soft dependency on _Zot's Only Silver_. _Sterling & Black_ should work with any mod that provides silver ingots, as long as they are properly tagged as "forge:ingots/silver". However, the special silver-only enchantments are only available if _Zot's Only Silver_ is installed.
+
+## 1.14.4 to 1.15.2
 
 **IMPORTANT** : This addition requires Simple Ores 1.15.2-2.1.9.2+, and Fusion 1.15.2-2.5.12.1, and also has a soft dependency on _Zot's Only Silver_. _Sterling & Black_ should work with any mod that provides silver ingots, as long as they are properly tagged as "forge:ingots/silver". However, the special silver-only enchantments are only available if _Zot's Only Silver_ is installed.
 
