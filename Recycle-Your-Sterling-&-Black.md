@@ -18,6 +18,6 @@ Items in _italics_ produce two recycled chunks, but require two blocks of gravel
 
 # Recycle Your Silver
 
-As of version XX-yy, "Recycle Your Silver" has been rolled into **Sterling and Black** and provides fusion recycling of **Zot's Only Silver** items.
+As of version SterlingAndBlack-1.14.4-2.0.0.1, "Recycle Your Silver" has been rolled into **Sterling and Black** and provides fusion recycling of **Zot's Only Silver** items.
 
 TODO
